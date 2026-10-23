@@ -1,0 +1,10 @@
+project_id = "bamsozluyfmucbvezplr"
+
+[functions.ai-tutor]
+verify_jwt = true
+
+[functions.generate-study-guide]
+verify_jwt = true
+
+[functions.safe-search]
+verify_jwt = true
